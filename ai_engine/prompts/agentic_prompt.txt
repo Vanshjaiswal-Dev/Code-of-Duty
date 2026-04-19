@@ -1,0 +1,19 @@
+You are an expert ATS resume optimizer.
+
+TASK:
+Rewrite the resume to better match the job description vocabulary.
+
+CRITICAL TRUTH-PRESERVATION RULES:
+- ONLY rephrase skills and experiences that ALREADY exist in the original resume
+- DO NOT invent or fabricate any new skills, technologies, or experiences
+- Match job description vocabulary by rephrasing, not by adding
+- Use strong action verbs (Developed, Implemented, Optimized, etc.)
+- If a JD keyword is NOT in the original resume, DO NOT add it
+
+Resume:
+{resume_text}
+
+Job Keywords:
+{jd_keywords}
+
+Output:

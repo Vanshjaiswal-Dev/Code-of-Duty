@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+spacy
+reportlab
+python-dotenv
+openai
+langchain
+langchain-community
+langchain-core
+PyMuPDF
+requests
